@@ -1,0 +1,16 @@
+{
+    "programa":  "Auxiliar",
+    "version":  "1.5.0+8",
+    "paquete":  "Instalar Auxiliar 1.5.0.exe",
+    "tamano":  17781248,
+    "sha256":  "b1d64179affb3a1028dcc893516fb686db311fc311342449803e9ebad31b273b",
+    "novedades":  [
+                      "Clave de entrada: se pone una vez desde el menú y Auxiliar la pide al abrir.",
+                      "Ventas por vendedor y fecha, con su Excel.",
+                      "Recibo de caja y nota crédito: se anotan y se pueden imprimir.",
+                      "Datos del almacén: se escriben una vez y salen arriba del papel.",
+                      "Nueva remisión aprovecha toda la pantalla, con lista de vendedores.",
+                      "La factura también se puede anotar en una remisión ya pagada.",
+                      "Las versiones nuevas también llegan por internet."
+                  ]
+}
